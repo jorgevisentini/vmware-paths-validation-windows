@@ -1,0 +1,19 @@
+[vcenter]
+# Preencha os dados do vCenter.
+host = vcenter.exemplo.local
+port = 443
+user = dominio\usuario
+
+# Na primeira execucao, deixe "password" vazio: a senha sera solicitada no
+# console (ou informe-a em texto claro em "password"). O script ira cifra-la
+# com DPAPI, preencher "password_enc" e limpar "password" automaticamente.
+password =
+password_enc =
+
+[options]
+# 0 = sem output, 1 = basico, 2 = detalhado
+debug_level = 1
+
+# true = valida o certificado TLS do vCenter (use quando o certificado for
+# confiavel). false = aceita certificado autoassinado (padrao).
+verify_ssl = false

@@ -1,0 +1,18 @@
+# Ambiente virtual e cache do Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Configuracao local: contem host, usuario e senha cifrada (DPAPI).
+# Use vmware-paths-validation.conf.example como modelo.
+vmware-paths-validation.conf
+
+# Relatorios gerados: contem a topologia de storage do ambiente.
+reports/
+
+# Editores e sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
